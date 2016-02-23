@@ -1,6 +1,6 @@
 # What is SPARX-alpha
 
-SPARX-alpha is a simulation package for astronomical <radiative transfer>.
+SPARX-alpha is a simulation package for astronomical radiative transfer.
 
 # Why do we build SPARX-alpha
 
