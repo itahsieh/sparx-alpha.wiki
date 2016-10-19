@@ -1,6 +1,6 @@
 # What is SPARX
 
-SPARX is the **S**imulation **P**ackage for **A**stronomical **R**adiative **X**fer.
+SPARX stands for **S**imulation **P**ackage for **A**stronomical **R**adiative **X**fer.
 
 
 # Why do we build SPARX
